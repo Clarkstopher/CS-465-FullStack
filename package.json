@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/Clarkstopher/CS-465-FullStack#readme",
   "dependencies": {
-    "express": "^5.1.0"
+    "express": "^5.1.0",
+    "express-handlebars": "^8.0.3"
   }
 }
