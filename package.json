@@ -2,7 +2,7 @@
   "name": "cs-465-fullstack",
   "version": "1.0.0",
   "description": "CS-465 Full Stack Development with MEAN",
-  "main": "index.js",
+  "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -19,8 +19,10 @@
   },
   "homepage": "https://github.com/Clarkstopher/CS-465-FullStack#readme",
   "dependencies": {
+    "cookie-parser": "^1.4.7",
     "express": "^5.1.0",
     "express-handlebars": "^8.0.3",
-    "mongoose": "^9.0.0"
+    "mongoose": "^9.0.0",
+    "morgan": "^1.10.1"
   }
 }
