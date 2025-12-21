@@ -1,8 +1,7 @@
-const express = require('express');
-const router = express.Router();
-const travelerController = require('../controllers/travel');
+const express = require('express'); 
+const router = express.Router(); 
+const travelerController = require('../controllers/travel'); 
 
-router.get('/', travelerController.home);
-router.get('/travel', travelerController.travel);
-
+// Only use the function that actually exists 
+router.get('/', travelerController.travel); 
 module.exports = router;

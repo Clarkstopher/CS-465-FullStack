@@ -2,8 +2,9 @@
   "name": "cs-465-fullstack",
   "version": "1.0.0",
   "description": "CS-465 Full Stack Development with MEAN",
-  "main": "app.js",
+  "main": "node app.js",
   "scripts": {
+    "start" : "node server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -22,6 +23,7 @@
     "cookie-parser": "^1.4.7",
     "express": "^5.1.0",
     "express-handlebars": "^8.0.3",
+    "hbs": "^4.2.0",
     "mongoose": "^9.0.0",
     "morgan": "^1.10.1"
   }
