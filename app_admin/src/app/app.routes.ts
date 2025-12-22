@@ -4,6 +4,7 @@ import { Routes } from '@angular/router';
 import { AddTrip } from './add-trip/add-trip';
 import { TripListing } from './trip-listing/trip-listing';
 import { EditTrip } from './edit-trip/edit-trip';
+import { LoginComponent } from './login/login';
 
 //export const routes: Routes = [
     //{ path: 'add-trip', component: AddTrip },
@@ -24,5 +25,11 @@ export const routes: Routes = [
     path: 'edit-trip',
     loadComponent: () =>
       import('./edit-trip/edit-trip').then(m => m.EditTrip)
-  }
+  },
+  {
+    path: 'login',
+    loadComponent: () =>
+      import('./login/login').then(m => m.LoginComponent)
+  },
+  { path: '', component: TripListing, pathMatch: 'full' }
 ];
